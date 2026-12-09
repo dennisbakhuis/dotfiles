@@ -175,14 +175,14 @@
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high",
-      "autoCompactWindow": 400000
+      "autoCompactWindow": "auto"
     },
     "claude-fable-5-1": {
       "effortLevel": "high",
-      "autoCompactWindow": 400000
+      "autoCompactWindow": "auto"
     },
     "claude-fable-5-2": {
-      "autoCompactWindow": 400000
+      "autoCompactWindow": "auto"
     }
   },
   "skipDangerousModePermissionPrompt": true,
