@@ -12,7 +12,7 @@
 #   end                    -> clear
 #
 # Other agents reuse this script by setting TMUX_AGENT (the opencode plugin in
-# opencode/plugins/tmux-status sets TMUX_AGENT=opencode); tmux puts a dim "o" in
+# opencode/plugins/tmux-status sets TMUX_AGENT=opencode); tmux puts a dim "◇" in
 # front of the mark of any pane whose @pane_agent is opencode.
 #
 # Pane options written: @pane_status, @pane_wait_reason, @pane_agent.
