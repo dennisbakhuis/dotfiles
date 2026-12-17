@@ -32,12 +32,11 @@ SHELL = "/opt/homebrew/bin/fish"
 # Key bindings #
 ################
 # CSI corrections
-# [[keyboard.bindings]]
-# key = 'Enter'
-# mods = 'Shift'
-# # chars = "^[[13;5u"
-# chars = "\u001b[13;2u"
-#
+[[keyboard.bindings]]
+key = 'Enter'
+mods = 'Shift'
+chars = "\u001b[13;2u"
+
 # [[keyboard.bindings]]
 # key = 'Tab'
 # mods = 'Control'
